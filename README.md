@@ -1,6 +1,6 @@
 # Hi, I’m Prabhnoor Singh 👋
 
-![Header](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
+![Coding Fun](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)
 
 **Software Engineer, AI Automation** · Manulife · Waterloo, Ontario, Canada
 
@@ -9,12 +9,14 @@
 I’ve spent 4+ years building and testing software, mostly in **Java** and **Python**. Today I focus on backend services and AI agents. I also AWS and Databricks certified. My favourite projects start with a task someone has to repeat by hand.
 
 ## What I’m building at Manulife
+![Header](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
-![Coding Fun](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)
 
 - **Test automation** · I designed and built an AI agent that runs UI and integration tests across multiple applications.
 - **Workflow automation** · I co-developed a second agent that uses GitHub Actions to automate tasks across tools and platforms.
 - **Batch processing** · I migrated data processing workflows from a legacy .NET application to Databricks and Kubernetes.
+
+More importantly, looking forward to learning more and implementing a lot!
 
 ## Featured project
 
