@@ -1,5 +1,7 @@
 # Hi, I’m Prabhnoor Singh 👋
 
+![Header](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
+
 **Software Development Engineer at Manulife** · Waterloo, Ontario, Canada
 
 [Portfolio](https://prabhnosingh.github.io/) · [LinkedIn](https://www.linkedin.com/in/prabhnosingh/) · [Email](mailto:prabhnosingh@gmail.com)
@@ -7,6 +9,8 @@
 I build backend services and data pipelines for financial systems. My favourite part of the job is finding a step my teammates repeat by hand and building a tool that takes care of it.
 
 ## What I’m building at Manulife
+
+![Coding Fun](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)
 
 - **Data pipelines** · I’m helping move batch workloads from a legacy .NET application to Databricks.
 - **Workflow automation** · I’m co-developing an AI agent that uses GitHub Actions to coordinate tasks across tools and platforms.
