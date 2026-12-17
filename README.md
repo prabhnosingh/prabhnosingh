@@ -1,60 +1,34 @@
-# 💻 Prabhnoor Singh
+# Hi, I’m Prabhnoor Singh 👋
 
-![Header](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
+**Software Development Engineer at Manulife** · Waterloo, Ontario, Canada
 
-Hi there! 👋 I'm **Prabhnoor Singh**, a Software Developer with a passion for building and testing scalable applications, optimizing cloud infrastructure, and implementing efficient systems. Welcome to my GitHub profile!
+[Portfolio](https://prabhnosingh.github.io/) · [LinkedIn](https://www.linkedin.com/in/prabhnosingh/) · [Email](mailto:prabhnosingh@gmail.com)
 
----
+I build backend services and data pipelines for financial systems. My favourite part of the job is finding a step my teammates repeat by hand and building a tool that takes care of it.
 
-## 🛠️ Skills & Tools Breakdown
+## What I’m building at Manulife
 
-### Frontend
-**React.js**, **HTML5/CSS3**, **JavaScript**
+- **Data pipelines** · I’m helping move batch workloads from a legacy .NET application to Databricks.
+- **Workflow automation** · I’m co-developing an AI agent that uses GitHub Actions to coordinate tasks across tools and platforms.
+- **Software testing** · I designed and built an AI agent that runs UI and integration tests across multiple applications.
 
-### Backend
-**Node.js**, **Python**, **Java**, **C/C++**, **Groovy**, **.NET (C#)**
+## Earlier work
 
-### Frameworks
-**Spring Boot**, **Spring Test**, **Django**, **FastAPI**, **Express.js**, **MVC Architecture**
+At **RBC**, I built Python and SQL workflows that compared internal financial records with third-party data, cutting verification time by **80%**.
 
-### Testing & Automation
-**Selenium**, **JUnit**, **NUnit**, **SoapUI**, **ReadyAPI**, **Test Automation**, **Appium**
+At **BlackBerry**, I helped automate the migration of **10,000+ SoapUI test cases** to reduce licensing costs.
 
-### Databases
-**PostgreSQL**, **MySQL**, **SQLite**, **MongoDB**
+## My toolkit
 
-### CI/CD & DevOps
-**Jenkins**, **Docker, AWS cloud, Postman, Github, Gerrit**
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, Python, C#, SQL, JavaScript |
+| Backend | Spring Boot, .NET, FastAPI, Node.js, microservices, REST APIs, GraphQL |
+| Applied AI | LLM applications, AI agents, retrieval-augmented generation (RAG), Model Context Protocol (MCP) |
+| Data & messaging | Databricks, Apache Spark, Kafka, PostgreSQL, MongoDB |
+| Cloud & CI/CD | AWS, Azure, Docker, Kubernetes, GitHub Actions, Jenkins |
+| Frontend & testing | React, Playwright, JUnit, NUnit |
 
----
+## Beyond work
 
-## 🚀 What I'm Currently Working On
-![Coding Fun](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)
-<!-- - **🌐 Interning at BlackBerry** as a Software tools Developer, building and debugging custom libraries for reducing cost overheads. -->
-- **🌐 I recently joined RBC as an SDE!** Looking forward to learning more and implementing a lot.
-- ☁️ Solving DSA problems on LeetCode and Hackerrank.
-- **⚙️ Finding and working towards solving real-world problems.** 
----
-
-
-
-<!-- ## 🎯 Fun Fact
-
-![Coding Fun](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif) -->
-
-<!-- I recently joined RBC as an SDET! Looking forward to learning more and implementing a lot. -->
-<!-- When I'm not coding, in this phase of my career, you’ll find me applying to new job openings. So, if you have something that will redeem me from applying jobs and get me back to coding, ping me!! -->
-
-
----
-
-## 📫 Let's Connect
-
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-1E90FF?style=flat-square)](https://prabhnosingh.github.io/) [![Gmail](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:prabhnosingh@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/prabhnosingh/)
-
-
-
-
-
-
-Thanks for stopping by! 😊 Feel free to reach out to chat about tech, collaboration, or anything in between!
+I solve algorithm problems on [LeetCode](https://leetcode.com/u/prabhnosingh/). If you’re building developer tools or using AI to automate software testing, I’d love to [compare notes](mailto:prabhnosingh@gmail.com).
