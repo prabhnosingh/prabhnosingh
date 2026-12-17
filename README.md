@@ -6,7 +6,7 @@
 
 [Portfolio](https://prabhnosingh.github.io/) · [LinkedIn](https://www.linkedin.com/in/prabhnosingh/) · [Email](mailto:prabhnosingh@gmail.com)
 
-I’ve spent 4+ years building and testing software, mostly in **Java** and **Python**. Today I focus on backend services and AI agents. My favourite projects start with a task someone has to repeat by hand.
+I’ve spent 4+ years building and testing software, mostly in **Java** and **Python**. Today I focus on backend services and AI agents. I also AWS and Databricks certified. My favourite projects start with a task someone has to repeat by hand.
 
 ## What I’m building at Manulife
 
@@ -42,13 +42,14 @@ I led a team of four in building a web app that estimates the price of a used ca
 ## Education & credentials
 
 I earned my **Master of Applied Computing** at the **University of Windsor** in 2024.
+I received RBC’s **Made a Difference Award** for using AI tools to speed up workflows.
 
+Certs:
 - [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/83f0d27d-89a4-49e4-857e-7efdfacb64e0/public_url/)
 - [AWS Certified Cloud Practitioner](https://www.credly.com/badges/72759971-4d88-46d0-89d5-afebf371a699/public_url)
 - [Databricks Certified Data Engineer Associate](https://credentials.databricks.com/0e846659-66e6-4513-be81-77dc6c2748f9#acc.onTBG9ip)
 
-I received RBC’s **Made a Difference Award** for using AI tools to speed up workflows.
 
 ## Beyond work
 
-I solve algorithm problems on [LeetCode](https://leetcode.com/u/prabhnosingh/). If you’re building developer tools or using AI to automate software testing, I’d love to [compare notes](mailto:prabhnosingh@gmail.com).
+I solve algorithm problems on [LeetCode](https://leetcode.com/u/prabhnosingh/). If you’re building developer tools or using AI to automate, I’d love to [compare notes](mailto:prabhnosingh@gmail.com).
