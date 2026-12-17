@@ -9,7 +9,6 @@
 I’ve spent 4+ years building and testing software, mostly in **Java** and **Python**. Today I focus on backend services and AI agents. I also AWS and Databricks certified. My favourite projects start with a task someone has to repeat by hand.
 
 ## What I’m building at Manulife
-![Header](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
 
 - **Test automation** · I designed and built an AI agent that runs UI and integration tests across multiple applications.
