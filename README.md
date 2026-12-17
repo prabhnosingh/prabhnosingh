@@ -24,7 +24,7 @@ I led a team of four in building a web app that estimates the price of a used ca
 
 ## Earlier work
 
-- **RBC Wealth Management** · I optimized Java and Spring Boot microservices that handle **50,000+ transactions a day**, making transaction processing **95× faster**. Combining third-party feeds with internal data cut end-to-end validation time by **25%**.
+- **RBC Wealth Management** · I optimized workflows that handle **50,000+ transactions a day**, making transaction processing **95× faster**. Combining third-party feeds with internal data cut end-to-end validation time by **25%**.
 - **BlackBerry** · I wrote a Python tool that migrated **10,000+ SoapUI tests** to a Groovy framework for testing REST APIs, eliminating **$30,000 in licensing costs**.
 - **Amdocs** · I improved Spring Boot service performance by **30%** through PostgreSQL indexing, query caching, and connection pooling.
 
